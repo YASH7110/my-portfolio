@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Professional Portfolio</title>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        linkedin: '#0077b5',
+                        github: '#333333',
+                        kaggle: '#20BEFF',
+                    },
+                    animation: {
+                        'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom Scrollbar for a cleaner look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0f172a; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #334155; 
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="relative min-h-screen flex flex-col items-center justify-center p-4 sm:p-8 font-sans overflow-x-hidden selection:bg-cyan-500 selection:text-white">
+
+    <!-- Powerful Background with Overlay -->
+    <div class="fixed inset-0 z-0">
+        <!-- Abstract Tech/Data Background Image -->
+        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2072&auto=format&fit=crop" 
+             alt="Background" 
+             class="w-full h-full object-cover">
+        
+        <!-- Dark Gradient Overlay for Readability -->
+        <div class="absolute inset-0 bg-gradient-to-br from-slate-900/90 via-slate-900/80 to-slate-900/60"></div>
+    </div>
+
+    <!-- Main Glass Container -->
+    <main class="relative z-10 w-full max-w-md mx-auto animate-fade-in-up">
+        
+        <!-- Glass Effect Card -->
+        <div class="bg-slate-900/40 backdrop-blur-xl border border-white/10 rounded-3xl p-8 shadow-2xl animate-float ring-1 ring-white/5">
+            
+            <!-- Profile Header -->
+            <div class="text-center mb-8">
+                <!-- Avatar -->
+                <div class="relative w-24 h-24 mx-auto mb-4 group">
+                    <div class="absolute inset-0 bg-gradient-to-r from-cyan-400 to-blue-500 rounded-full blur opacity-75 group-hover:opacity-100 transition duration-500"></div>
+                    <div class="relative w-full h-full rounded-full overflow-hidden ring-2 ring-white/20 bg-slate-800 flex items-center justify-center text-slate-400">
+                        <!-- INSTRUCTIONS: Save your photo as 'profile.jpg' in the same folder as this file. -->
+                        <img src="compress.jpg" 
+                             alt="Profile" 
+                             class="w-full h-full object-cover object-top"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
+                        
+                        <!-- Fallback Icon (Only shows if profile.jpg is missing) -->
+                        <i class="fa-solid fa-user text-4xl text-white/80 hidden" style="display: none;"></i>
+                    </div>
+                </div>
+
+                <!-- Name & Title -->
+                <h1 class="text-3xl font-bold text-white mb-2 tracking-tight">YASH PRATAP SINGH</h1>
+                <div class="inline-block px-3 py-1 bg-white/10 rounded-full border border-white/5 mb-4">
+                    <p class="text-sm text-cyan-300 font-medium tracking-wide uppercase">Data Scientist & Developer</p>
+                </div>
+                
+                <!-- Short Bio -->
+                <p class="text-slate-300 text-sm leading-relaxed max-w-xs mx-auto">
+                    Building the future with data. Passionate about ML models, open source, and scalable architecture.
+                </p>
+            </div>
+
+            <!-- Links Section -->
+            <div class="space-y-4">
+                
+                <!-- LinkedIn -->
+                <a href="https://www.linkedin.com/in/yash-pratap-singh-30a70a361/" target="_blank" rel="noopener noreferrer" 
+                   class="group flex items-center justify-between p-4 bg-white hover:bg-linkedin border border-transparent rounded-xl shadow-lg transition-all duration-300 transform hover:-translate-y-1 hover:shadow-linkedin/25">
+                    <div class="flex items-center space-x-4">
+                        <div class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-linkedin group-hover:text-linkedin group-hover:bg-white transition-colors">
+                            <i class="fa-brands fa-linkedin-in text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-slate-900 group-hover:text-white transition-colors">LinkedIn</h3>
+                            <p class="text-xs text-slate-500 group-hover:text-white/80 transition-colors">Connect professionally</p>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-arrow-right text-slate-300 group-hover:text-white transition-colors"></i>
+                </a>
+
+                <!-- GitHub -->
+                <a href="https://github.com/YASH7110" target="_blank" rel="noopener noreferrer" 
+                   class="group flex items-center justify-between p-4 bg-white hover:bg-github border border-transparent rounded-xl shadow-lg transition-all duration-300 transform hover:-translate-y-1 hover:shadow-github/25">
+                    <div class="flex items-center space-x-4">
+                        <div class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-github group-hover:text-github group-hover:bg-white transition-colors">
+                            <i class="fa-brands fa-github text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-slate-900 group-hover:text-white transition-colors">GitHub</h3>
+                            <p class="text-xs text-slate-500 group-hover:text-white/80 transition-colors">Check my repositories</p>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-arrow-right text-slate-300 group-hover:text-white transition-colors"></i>
+                </a>
+
+                <!-- Kaggle -->
+                <a href="https://www.kaggle.com/datasets/yashthakur1700/hanuman-mythological-dataset" target="_blank" rel="noopener noreferrer" 
+                   class="group flex items-center justify-between p-4 bg-white hover:bg-kaggle border border-transparent rounded-xl shadow-lg transition-all duration-300 transform hover:-translate-y-1 hover:shadow-kaggle/25">
+                    <div class="flex items-center space-x-4">
+                        <div class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-kaggle group-hover:text-kaggle group-hover:bg-white transition-colors">
+                            <i class="fa-brands fa-kaggle text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-slate-900 group-hover:text-white transition-colors">Kaggle</h3>
+                            <p class="text-xs text-slate-500 group-hover:text-white/80 transition-colors">View my datasets</p>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-arrow-right text-slate-300 group-hover:text-white transition-colors"></i>
+                </a>
+
+                <!-- Resume -->
+                <a href="Resume.pdf" target="_blank" class="group flex items-center justify-between p-4 bg-white/5 border border-white/10 rounded-xl hover:bg-white/10 transition-all duration-300 backdrop-blur-sm">
+                    <div class="flex items-center space-x-4">
+                        <div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white">
+                            <i class="fa-solid fa-file-pdf"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-white">Resume</h3>
+                            <p class="text-xs text-slate-400">Download PDF</p>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-download text-slate-500 group-hover:text-white transition-colors"></i>
+                </a>
+
+            </div>
+
+            <!-- Footer -->
+            <footer class="mt-10 text-center border-t border-white/10 pt-6">
+                <div class="flex justify-center space-x-6 mb-4">
+                    <a href="mailto:your@email.com" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-slate-400 hover:text-white hover:bg-white/10 transition-all duration-300">
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+                </div>
+                <p class="text-xs text-slate-500">© <span id="year"></span> Your Name. <br>Designed for impact.</p>
+            </footer>
+        </div>
+    </main>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
